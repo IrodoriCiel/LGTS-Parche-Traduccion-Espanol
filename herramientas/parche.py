@@ -344,18 +344,31 @@ def abrir_perezoso(game, blocks, nodes, data_start, gen):
     return env, archivos
 
 
-def cambiar_texto(obj, tr, campo="m_text", encoger=None):
+# Textos de ejemplo («Purchase», «Choice»...) que el juego cambia por frases enteras al jugar. Conservan su salto de
+# línea aunque el ejemplo quede en una sola palabra: si no, las opciones largas se salen del papel.
+CON_TEXTO_VARIABLE = {
+    ("level0", 6047),                                           # opciones de diálogo: 2.ª de dos
+    ("level0", 6105), ("level0", 6172),                         # 3.ª y 4.ª de cuatro
+    ("sharedassets0.assets", 6205), ("sharedassets0.assets", 6117),     # Historial: opción elegida y escena
+    ("sharedassets0.assets", 6072),                             # lugar de la partida guardada
+    ("resources.assets", 15605), ("resources.assets", 17900),   # acertijo de la cubeta: descripción y título
+    *(("level0", p) for p in (5918, 6071, 6080, 6081, 6082, 6083, 6084, 6085, 6086, 6146)),    # avisos de controles
+}
+
+
+def cambiar_texto(obj, tr, campo="m_text", encoger=None, variable=False):
     """Traduce el campo de texto de un componente (m_text en TextMeshPro, m_Text en UI.Text...).
 
     encoger: tamaño mínimo de letra. Si se indica, TMP encoge el texto hasta que quepa
     en su caja (ajuste automático), para etiquetas pensadas al milímetro para el inglés.
+    variable: el juego pondrá ahí otros textos (CON_TEXTO_VARIABLE); no se toca el salto de línea.
     """
     t = obj.read_typetree()
     es = tr(t[campo])
     if es and es != t[campo]:
         t[campo] = es
         # una sola palabra que no cabe: TMP la parte letra por letra («MOVE» → «MOVE/R»); mejor que se salga un poco
-        if t.get("m_enableWordWrapping") and una_palabra(es):
+        if not variable and t.get("m_enableWordWrapping") and una_palabra(es):
             t["m_enableWordWrapping"] = 0
         if encoger and "m_enableAutoSizing" in t:
             t["m_enableAutoSizing"] = 1
@@ -654,7 +667,8 @@ def aplicar(version=None):
     cambiados = set()
     for r in ubic:
         if r["bundle"] == "data.unity3d" and cambiar_texto(sfs[r["file"]].objects[r["pid"]], tr_fijos,
-                                                           r.get("campo", "m_text"), r.get("encoger")):
+                                                           r.get("campo", "m_text"), r.get("encoger"),
+                                                           (r["file"], r["pid"]) in CON_TEXTO_VARIABLE):
             n += 1; modificados.add(r["file"]); cambiados.add((r["file"], r["pid"]))
     print("Textos fijos en escenas:", n)
     ajustados = ajustar_interfaz(sfs)

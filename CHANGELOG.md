@@ -2,6 +2,10 @@
 
 Lo que trae cada versión del parche, la más nueva arriba. El instalador muestra estas novedades al actualizar, y cada publicación en GitHub lleva las de su versión.
 
+## 1.2.3 — 2026-12-29
+
+- Diálogos: las opciones largas ya no se salen del papel; ahora se acomodan en varias líneas.
+
 ## 1.2.2 — 2026-12-29
 
 - Inventario: los nombres largos, como «Aceite de Santa Walpurga», ya no se enciman con la cantidad ni con el icono.
