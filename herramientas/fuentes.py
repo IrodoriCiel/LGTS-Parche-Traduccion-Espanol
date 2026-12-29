@@ -6,6 +6,10 @@ ve distinta. Aquí se dibujan esas letras en el atlas de la propia fuente, con
 el mismo campo de distancia (SDF) que usa TextMeshPro, y se registran en sus
 tablas de glifos y caracteres.
 
+Merriweather-Bold y Merriweather-Regular son «dinámicas» (el juego les añade letras mientras
+corre), pero su atlas de 512 x 512 ya viene lleno o casi: cuando no cabe una letra pasa lo
+mismo que con las estáticas. Por eso también se completan aquí.
+
 Cada letra nueva se saca de una de tres fuentes:
   ttf       el archivo de la fuente (Merriweather es OFL y va en herramientas/fuentes/)
   donante   otra fuente TMP del juego con el mismo diseño que sí tiene la letra
@@ -27,6 +31,8 @@ INDICE_BASE = 60000   # índices de glifo nuevos (no chocan con los de la fuente
 
 RECETAS = {
     "Merriweather-BoldItalic SDF": dict(ttf=os.path.join(DIR, "fuentes", "Merriweather-BoldItalic.ttf")),
+    "Merriweather-Bold SDF": dict(ttf=os.path.join(DIR, "fuentes", "Merriweather-Bold.ttf")),
+    "Merriweather-Regular SDF": dict(ttf=os.path.join(DIR, "fuentes", "Merriweather-Regular.ttf")),
     "Adorn Serif SDglowF": dict(donante="Adorn Serif SDF"),
     "Adornwhite": dict(donante="Adorn Serif SDF"),
     "Adornwhite Stroke": dict(donante="Adorn Serif SDF"),
@@ -214,6 +220,7 @@ def generar(t, atlas, receta, donante=None):
     """Devuelve (t nuevo, atlas nuevo de arriba abajo, letras añadidas). No modifica los originales."""
     t = json.loads(json.dumps(t, default=str))
     atlas = atlas.copy()
+    alto_viejo = atlas.shape[0]
     pad, puntos = t["m_AtlasPadding"], t["m_FaceInfo"]["m_PointSize"]
     tiene = {c["m_Unicode"] for c in t["m_CharacterTable"]}
     nuevas = []
@@ -268,6 +275,15 @@ def generar(t, atlas, receta, donante=None):
         t["m_CharacterTable"].append(dict(m_ElementType=1, m_Unicode=ord(letra), m_GlyphIndex=indice, m_Scale=1.0))
         t["m_UsedGlyphRects"].append(dict(m_X=x - pad, m_Y=y - pad, m_Width=w + 2 * pad, m_Height=h + 2 * pad))
         indice += 1
+    if t.get("m_AtlasPopulationMode") == 1:
+        # fuente dinámica: el juego coloca más letras en m_FreeGlyphRects; que no pise las nuevas
+        puestas = t["m_UsedGlyphRects"][-len(nuevas):] if nuevas else []
+        choca = lambda a, b: (a["m_X"] < b["m_X"] + b["m_Width"] and b["m_X"] < a["m_X"] + a["m_Width"]
+                              and a["m_Y"] < b["m_Y"] + b["m_Height"] and b["m_Y"] < a["m_Y"] + a["m_Height"])
+        t["m_FreeGlyphRects"] = [r for r in t["m_FreeGlyphRects"] if not any(choca(r, p) for p in puestas)]
+        techo = max([alto_viejo] + [p["m_Y"] + p["m_Height"] for p in puestas])
+        if H - techo > 1:
+            t["m_FreeGlyphRects"].append(dict(m_X=0, m_Y=techo, m_Width=atlas.shape[1] - 1, m_Height=H - techo - 1))
     t["m_AtlasHeight"] = H
     t["m_CreationSettings"]["atlasHeight"] = H
     return t, atlas, "".join(n[0] for n in nuevas)
@@ -370,7 +386,7 @@ def completar(archivos, ubicaciones):
             continue
         # solo se copian las tablas: las referencias (script, material, atlas) son propias de cada copia
         alto_original = t["m_AtlasHeight"]
-        for campo in ("m_GlyphTable", "m_CharacterTable", "m_UsedGlyphRects", "m_AtlasHeight"):
+        for campo in ("m_GlyphTable", "m_CharacterTable", "m_UsedGlyphRects", "m_FreeGlyphRects", "m_AtlasHeight"):
             t[campo] = nuevo[campo]
         t["m_CreationSettings"]["atlasHeight"] = nuevo["m_AtlasHeight"]
         # En data.unity3d el árbol de tipos generado lee la cabecera (m_GameObject, m_Enabled,

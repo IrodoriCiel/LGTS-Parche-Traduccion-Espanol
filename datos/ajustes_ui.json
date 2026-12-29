@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Tamaño y posición de elementos de la interfaz que cambian para que quepa el español. Cada entrada es un RectTransform: «antes» son los valores originales (si el juego cambió y no coinciden, se omite) y «ahora» los nuevos. Las medidas de texto son con la fuente real del juego.",
+  "_ayuda": "Tamaño y posición de elementos de la interfaz que cambian para que quepa el español. Cada entrada es un RectTransform (o un texto TextMeshPro, para su tamaño de letra): «antes» son los valores originales (si el juego cambió y no coinciden, se omite) y «ahora» los nuevos. Las medidas de texto son con la fuente real del juego.",
   "ajustes": [
     {
       "bundle": "data.unity3d",
@@ -27,6 +27,38 @@
       "ahora": {
         "m_SizeDelta.x": 144.38,
         "m_AnchoredPosition.x": -224.6
+      }
+    },
+    {
+      "bundle": "data.unity3d",
+      "file": "sharedassets0.assets",
+      "pid": 5470,
+      "nombre": "Fila del inventario · ItemView/Name (caja)",
+      "nota": "La fila mide 500 y la cantidad («x1») empieza en 353. La caja del nombre terminaba en 302; ahora llega a 345, para que los nombres largos se encojan lo menos posible.",
+      "antes": {
+        "m_SizeDelta.x": -197.6,
+        "m_AnchoredPosition.x": -98.8
+      },
+      "ahora": {
+        "m_SizeDelta.x": -155,
+        "m_AnchoredPosition.x": -77.5
+      }
+    },
+    {
+      "bundle": "data.unity3d",
+      "file": "sharedassets0.assets",
+      "pid": 6089,
+      "nombre": "Fila del inventario · ItemView/Name (letra)",
+      "nota": "Ajuste automático de TMP: los nombres que caben siguen a 36; los que no, se encogen hasta caber sin pisar la cantidad ni el icono («Aceite de Santa Walpurga» mide 449 a 36 y queda a unos 27).",
+      "antes": {
+        "m_enableAutoSizing": 0,
+        "m_fontSize": 36,
+        "m_fontSizeMin": 18,
+        "m_fontSizeMax": 72
+      },
+      "ahora": {
+        "m_enableAutoSizing": 1,
+        "m_fontSizeMax": 36
       }
     }
   ]

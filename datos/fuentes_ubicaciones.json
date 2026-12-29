@@ -170,6 +170,162 @@
 "file": "sharedassets0.assets",
 "pid": 5572,
 "nombre": "candlebrightred"
+},
+{
+"paquete": "controllerdisconnectpopup",
+"file": "cab-a122503cfef8400b36e27fa821c77af3",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "controllerdisconnectpopup",
+"file": "cab-a122503cfef8400b36e27fa821c77af3",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "daytimeskiploading",
+"file": "cab-e441ad1e6979a619a913c9eb8f5d28b0",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "daytimeskiploading",
+"file": "cab-e441ad1e6979a619a913c9eb8f5d28b0",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "largeinfopopup",
+"file": "cab-0d3009200d5938f78dbe7ea83802b950",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "largeinfopopup",
+"file": "cab-0d3009200d5938f78dbe7ea83802b950",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "mediumalertpopup",
+"file": "cab-82ad513eab0cb345a22297978e1cb235",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "mediumalertpopup",
+"file": "cab-82ad513eab0cb345a22297978e1cb235",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "mediumchoicepopup",
+"file": "cab-daa361105fd3b9133912733e7fb5c73e",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "mediumchoicepopup",
+"file": "cab-daa361105fd3b9133912733e7fb5c73e",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "mediummultiplechoicepopup",
+"file": "cab-9efc6853a04f7e23552d46bf47717d6f",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "mediummultiplechoicepopup",
+"file": "cab-9efc6853a04f7e23552d46bf47717d6f",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "minigames",
+"file": "cab-311b4de320e79cbf674fbdd3627804d5",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "minigames",
+"file": "cab-311b4de320e79cbf674fbdd3627804d5",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "rewardalertpopup",
+"file": "cab-d016f9bc8686d013b6877ad226ff51fa",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "rewardalertpopup",
+"file": "cab-d016f9bc8686d013b6877ad226ff51fa",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "romancealertpopup",
+"file": "cab-49242824b726cdc85dfe734859135992",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "romancealertpopup",
+"file": "cab-49242824b726cdc85dfe734859135992",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "smallalertpopup",
+"file": "cab-18221ac1dad28b677e6b32ab422ec2aa",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "smallalertpopup",
+"file": "cab-18221ac1dad28b677e6b32ab422ec2aa",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "smallchoicepopup",
+"file": "cab-fe830412ac635c24c82c57f8c042ff6e",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "smallchoicepopup",
+"file": "cab-fe830412ac635c24c82c57f8c042ff6e",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "uiloading",
+"file": "cab-2fbea0181bd6a2d06107e6a480977fb5",
+"pid": -3268536564986921539,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "uiloading",
+"file": "cab-2fbea0181bd6a2d06107e6a480977fb5",
+"pid": -5373108965534692260,
+"nombre": "Merriweather-Regular SDF"
+},
+{
+"paquete": "data.unity3d",
+"file": "sharedassets0.assets",
+"pid": 5563,
+"nombre": "Merriweather-Bold SDF"
+},
+{
+"paquete": "data.unity3d",
+"file": "sharedassets0.assets",
+"pid": 5567,
+"nombre": "Merriweather-Regular SDF"
 }
 ]
 }

@@ -158,12 +158,6 @@ def _detalle(d):
     return out
 
 
-def _centrado(texto, hueco):
-    """El texto rellenado con espacios a ambos lados hasta ocupar `hueco` caracteres."""
-    falta = hueco - len(texto)
-    return " " * (falta // 2) + texto + " " * (falta - falta // 2)
-
-
 def _usos_ldstr(d, token):
     """Posiciones de cada instrucción `ldstr` (0x72) que carga ese token."""
     patron = b"\x72" + token
@@ -202,9 +196,13 @@ def redirigir(d, mapa):
         else:
             libres.remove(donante)
             dpl, dpt, dcap = donante
-            texto = _centrado(es, dcap)
-            d[dpt:dpt + dcap * 2] = texto.encode("utf-16-le")
-            d[dpt + dcap * 2] = 1 if any(ord(c) > 0x7E for c in texto) else 0
+            # la cadena se acorta a su largo real (los donantes miden menos de 64 caracteres: su longitud
+            # ocupa 1 byte). Rellenarla con espacios correría a la derecha los textos centrados. Lo que
+            # sobra queda en ceros, que en el #US son entradas vacías.
+            assert dpt - dpl == 1
+            n = len(es) * 2
+            d[dpl] = n + 1
+            d[dpt:dpt + dcap * 2 + 1] = (es.encode("utf-16-le") + bytes([any(ord(c) > 0x7E for c in es)])).ljust(dcap * 2 + 1, b"\0")
             nuevo = struct.pack("<I", 0x70000000 | (dpl - ini))
             for u in usos:
                 d[u + 1:u + 5] = nuevo

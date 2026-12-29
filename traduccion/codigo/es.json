@@ -8,7 +8,7 @@
   },
   "_max": {
     "Quit to Title Screen?": 21, "Save these settings?": 20, "Keep this Controller Profile?": 29,
-    "Load Game?": 10, "CANT USE ITEM!": 14, "Please select 2 buckets!": 24,
+    "Load Game?": 10, "Continue?": 9, "Leave?": 6, "CANT USE ITEM!": 14, "Please select 2 buckets!": 24,
     "Answer Riddle ?": 15, "Controller disconnected!": 24, "Controller Disconnected!": 24,
     "Controller connected!": 21, "Buy this Image?": 15, "Redy, set.. Start!": 18,
     "<b>DATE</b>  ": 13, "<b>TIME</b>  ": 13, "NOT ENOUGH MONEY": 16,
@@ -21,6 +21,8 @@
   "Save these settings?": "¿Guardar ajustes?",
   "Keep this Controller Profile?": "¿Usar este perfil de control?",
   "Load Game?": "¿Cargar?",
+  "Continue?": "¿Continuar?",
+  "Leave?": "¿Salir?",
   "CANT USE ITEM!": "¡NO SE PUEDE!",
   "Please select 2 buckets!": "¡Elige 2 cubetas!",
   "Answer Riddle ?": "¿Responder?",

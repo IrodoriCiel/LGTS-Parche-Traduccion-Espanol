@@ -376,13 +376,13 @@ def _poner(t, ruta, valor):
     *camino, ultimo = ruta.split(".")
     for parte in camino:
         t = t[parte]
-    t[ultimo] = valor
+    t[ultimo] = type(t[ultimo])(valor)      # los interruptores (0/1) son enteros; las medidas, decimales
 
 
 def ajustar_interfaz(sfs, bundle="data.unity3d"):
     """Tamaños y posiciones de la interfaz que cambian para que quepa el español (datos/ajustes_ui.json).
 
-    Cada ajuste dice los valores de antes y los nuevos de un RectTransform. Si los de
+    Cada ajuste dice los valores de antes y los nuevos de un RectTransform o de un texto (TextMeshPro). Si los de
     antes no coinciden (otra versión del juego) no se toca nada. Devuelve los archivos internos modificados.
     """
     tocados = set()
@@ -399,8 +399,11 @@ def ajustar_interfaz(sfs, bundle="data.unity3d"):
             print(f"  AVISO: {a['nombre']} no está como se esperaba; no se ajusta")
             continue
         for k, v in a["ahora"].items():
-            _poner(t, k, float(v))
-        o.save_typetree(t)
+            _poner(t, k, v)
+        if o.type.name == "MonoBehaviour":
+            guardar(o, t)
+        else:
+            o.save_typetree(t)
         tocados.add(a["file"])
     return tocados
 

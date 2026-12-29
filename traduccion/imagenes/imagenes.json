@@ -353,5 +353,15 @@
     "path_id": 137
    }
   ]
+ },
+ {
+  "png": "gameoverlettering_es.png",
+  "destinos": [
+   {
+    "paquete": "data.unity3d",
+    "file": "sharedassets24.assets",
+    "path_id": 2
+   }
+  ]
  }
 ]

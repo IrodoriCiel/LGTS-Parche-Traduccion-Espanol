@@ -2,6 +2,13 @@
 
 Lo que trae cada versión del parche, la más nueva arriba. El instalador muestra estas novedades al actualizar, y cada publicación en GitHub lleva las de su versión.
 
+## 1.2.2 — 2026-12-29
+
+- Inventario: los nombres largos, como «Aceite de Santa Walpurga», ya no se enciman con la cantidad ni con el icono.
+- La pantalla de derrota dice «Fin de Juego» en vez de «Game Over», y la pregunta que sigue, «¿Continuar?».
+- Al salir de la pausa durante un diálogo, la pregunta sale en español: «¿Salir?».
+- En los textos en negrita, las letras con tilde y la «ñ» ya tienen el mismo grosor que las demás («Menú de obsequios»).
+
 ## 1.2.1 — 2026-11-02
 
 - Steam Deck: el instalador ya abre su ventana. En la 1.2.0 se quedaba en blanco porque no podía usar los gráficos de SteamOS.
