@@ -50,7 +50,7 @@ Hay un programa para **Windows** (`.zip` con un `.exe`) y otro para **Steam Deck
 
 **Necesitas:** Windows 10 u 11, el juego de Steam (probado con la versión 1.1.2) y unos 500 MB libres en el disco del juego. No necesitas instalar Python ni nada más.
 
-1. Descarga el **`.zip`** de la [última versión](../../releases/latest) (lleva la versión en el nombre, por ejemplo `Instalar-Traduccion-LGTS-1.2.0.zip`) y extráelo (clic derecho → *Extraer todo*).
+1. Descarga el **`.zip`** de la [última versión](../../releases/latest) (está en *Assets*; lleva la versión en el nombre: `Instalar-Traduccion-LGTS-X.Y.Z.zip`) y extráelo (clic derecho → *Extraer todo*).
 2. **Cierra el juego.**
 3. Abre el `.exe` que viene dentro: busca el juego solo en tus bibliotecas de Steam; si lo tienes en otra carpeta, elige **Lo instalé en otra carpeta** (o **Cambiar carpeta**) y selecciona la carpeta `Little Goody Two Shoes`. Comprueba que sea el juego, su versión y que no esté abierto.
 4. Presiona **Aplicar parche** y espera a que diga «¡Parche aplicado!» (menos de un minuto). **No abras el juego mientras tanto.**
@@ -61,7 +61,7 @@ Hay un programa para **Windows** (`.zip` con un `.exe`) y otro para **Steam Deck
 **Necesitas:** el juego de Steam instalado en la Deck (en la memoria interna o en la tarjeta SD) y unos 500 MB libres en ese disco.
 
 1. **Cierra el juego** y pasa al **Modo Escritorio**: botón Steam → *Apagar* → *Cambiar a escritorio*.
-2. Abre el navegador, entra a la [última versión](../../releases/latest) y descarga el **`.tar.gz`** que dice **SteamDeck** (por ejemplo `Instalar-Traduccion-LGTS-1.2.0-SteamDeck.tar.gz`). Queda en la carpeta *Descargas*.
+2. Abre el navegador, entra a la [última versión](../../releases/latest) y descarga el **`.tar.gz`** que dice **SteamDeck** (`Instalar-Traduccion-LGTS-X.Y.Z-SteamDeck.tar.gz`). Queda en la carpeta *Descargas*.
 3. Extráelo: clic derecho sobre el archivo → *Extraer* → *Extraer aquí*.
 4. Abre con doble clic el archivo `Instalar-Traduccion-LGTS-…-SteamDeck` (si pregunta qué hacer, elige **Ejecutar**). Busca el juego solo en tus bibliotecas de Steam, también en la tarjeta SD.
 5. Presiona **Aplicar parche** y espera a que diga «¡Parche aplicado!» (menos de un minuto). Luego cierra el programa.
@@ -122,6 +122,12 @@ Solo archivos del juego: se añade la traducción al final de `data.unity3d` y s
 
 Repórtalo con una captura abriendo un [issue](../../issues/new/choose). ¡Ayuda mucho!
 </details>
+
+## ✍️ Cómo está hecha la traducción
+
+La primera versión del texto se hizo **con ayuda de IA**, siguiendo una guía de estilo y un glosario. Desde entonces se corrige con lo que encuentro y con lo que reportan los jugadores. Todavía no está revisada jugando de principio a fin, así que puede quedar alguna frase rara o algún texto que no encaje.
+
+Si ves uno, repórtalo: así mejora en cada versión.
 
 ## 🐞 Reportar un error
 
