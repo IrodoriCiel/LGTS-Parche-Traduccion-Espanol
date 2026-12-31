@@ -477,7 +477,7 @@
 },
 {
 "id": "Pickup/PIC_D_WSN-F_06_002",
-"es": "No me desvíes de mi camino predestinado, ¿eh?"
+"es": "No te desvíes de mi camino predestinado, ¿eh?"
 },
 {
 "id": "Pickup/PIC_4_2_OVP_01_001",
@@ -781,7 +781,7 @@
 },
 {
 "id": "Cursed_Memories/CSM_GG_03_001",
-"es": "¡Cuánto detesto a ustedes, ovejas ingenuas!"
+"es": "¡Cuánto las detesto a ustedes, ovejas ingenuas!"
 },
 {
 "id": "Cursed_Memories/CSM_GG_03_002",
@@ -965,7 +965,7 @@
 },
 {
 "id": "Cursed_Memories/CSM_GG_09_002",
-"es": "Todos los que conocen a <b>Él</b> comparten el mismo destino..."
+"es": "Todos los que lo conocen a <b>Él</b> comparten el mismo destino..."
 },
 {
 "id": "Cursed_Memories/CSM_GG_09_003",
@@ -973,7 +973,7 @@
 },
 {
 "id": "Cursed_Memories/CSM_GG_09_004",
-"es": "Las Doncellas Doradas pertenecemos a <b>Él</b>, muchacha."
+"es": "Las Doncellas Doradas le pertenecemos a <b>Él</b>, muchacha."
 },
 {
 "id": "Cursed_Memories/CSM_GG_09_005",
@@ -1157,11 +1157,11 @@
 },
 {
 "id": "Cursed_Memories/CSM_GG_23_007",
-"es": "Pero no olvides que compartirás nuestro destino si traicionas a <b>Él</b>..."
+"es": "Pero no olvides que compartirás nuestro destino si lo traicionas a <b>Él</b>..."
 },
 {
 "id": "Cursed_Memories/CSM_GG_23_008",
-"es": "¿Traicionar a <b>Él</b>? ¿Por qué lo haría?"
+"es": "¿Traicionarlo a <b>Él</b>? ¿Por qué lo haría?"
 },
 {
 "id": "Cursed_Memories/CSM_GG_23_009",
@@ -1385,7 +1385,7 @@
 },
 {
 "id": "Cursed_Memories/CSM_GG_15_008",
-"es": "Hace tantos años... si no hubiera conocido a <b>Él</b> en el bosque..."
+"es": "Hace tantos años... si no lo hubiera conocido a <b>Él</b> en el bosque..."
 },
 {
 "id": "Cursed_Memories/CSM_GG_15_009",
@@ -1405,7 +1405,7 @@
 },
 {
 "id": "Cursed_Memories/CSM_GG_16_003",
-"es": "No todos los que conocen a <b>Él</b> lo tienen."
+"es": "No todos los que lo conocen a <b>Él</b> tienen uno."
 },
 {
 "id": "Cursed_Memories/CSM_GG_16_004",
@@ -1981,7 +1981,7 @@
 },
 {
 "id": "Quests/MEET_SNAKE",
-"es": "¡Conoce a la serpiente en el bosque!"
+"es": "¡Reúnete con la serpiente en el bosque!"
 },
 {
 "id": "Quests/ATTEND_VIGIL",
@@ -2005,11 +2005,11 @@
 },
 {
 "id": "Quests/EXPLORE_WOODLAND_FINAL",
-"es": "¡Explora el bosque y encuentra a <b>Él</b>!"
+"es": "¡Explora el bosque y encuéntralo a <b>Él</b>!"
 },
 {
 "id": "Quests/FIND_HIM",
-"es": "¡Encuentra a <b>Él</b>!"
+"es": "¡Encuéntralo a <b>Él</b>!"
 },
 {
 "id": "Quests/GO_TO_INN",

@@ -2,6 +2,12 @@
 
 Lo que trae cada versión del parche, la más nueva arriba. El instalador muestra estas novedades al actualizar, y cada publicación en GitHub lleva las de su versión.
 
+## 1.2.4 — 2026-12-31
+
+- Diálogos: corregido el género de los personajes en muchas frases («Apfel está sano y salvo», Elise ya no dice «estoy harto»).
+- Diálogos: los personajes ya no mezclan «tú» y «usted» en varias conversaciones, y se corrigieron otras frases mal traducidas.
+- Inventario y canasta: «Place» y «Remove Item» ahora dicen «Colocar» y «¿Quitar objeto?».
+
 ## 1.2.3 — 2026-12-29
 
 - Diálogos: las opciones largas ya no se salen del papel; ahora se acomodan en varias líneas.
