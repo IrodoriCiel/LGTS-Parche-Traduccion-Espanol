@@ -1,4 +1,4 @@
-Traducción no oficial al español latinoamericano de **Little Goody Two Shoes**, hecha para fans. Probada con la versión 1.1.2 de Steam, en Windows 10 u 11 y en Steam Deck.
+Traducción no oficial al español latinoamericano de **Little Goody Two Shoes**, hecha para fans. Probada con la versión 1.1.2 del juego en Steam, en Windows 10 u 11 y en Steam Deck.
 
 ### Cómo aplicarla en Windows
 
