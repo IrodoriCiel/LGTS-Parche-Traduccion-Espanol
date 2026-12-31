@@ -2,9 +2,9 @@
   <img src=".github/assets/portada.jpg" alt="Pantalla de título de Little Goody Two Shoes en español: «El Secreto Yace En El Bosque»">
 </p>
 
-<h1 align="center">Little Goody Two Shoes en español</h1>
+<h1 align="center">Little Goody Two Shoes: traducción al español</h1>
 
-<p align="center">Traducción no oficial al <b>español latinoamericano</b></p>
+<p align="center">Parche no oficial en <b>español latinoamericano</b> para PC (Steam) y Steam Deck</p>
 
 <p align="center">
   <a href="../../releases/latest"><img src=".github/assets/boton-windows.png" width="300" alt="Descargar para Windows"></a>
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/github/v/release/IrodoriCiel/LGTS-Parche-Traduccion-Espanol?label=parche&color=c8202f&style=for-the-badge" alt="Versión del parche"></a>
-  <a href="../../releases"><img src="https://img.shields.io/github/downloads/IrodoriCiel/LGTS-Parche-Traduccion-Espanol/total?label=descargas&color=f4c55a&style=for-the-badge" alt="Descargas"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/github/v/release/IrodoriCiel/Little-Goody-Two-Shoes-Traduccion-Espanol?label=parche&color=c8202f&style=for-the-badge" alt="Versión del parche"></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/IrodoriCiel/Little-Goody-Two-Shoes-Traduccion-Espanol/total?label=descargas&color=f4c55a&style=for-the-badge" alt="Descargas"></a>
   <img src="https://img.shields.io/badge/juego-v1.1.2-1a2a6e?style=for-the-badge&logo=steam" alt="Probado con la versión 1.1.2 del juego">
 </p>
 
@@ -75,6 +75,12 @@ También encuentra el juego si lo tienes en la tarjeta SD.
 </details>
 
 <h3 align="center" id="ayuda"><img src=".github/assets/titulo-ayuda.png" height="52" alt="Preguntas frecuentes"></h3>
+
+<details>
+<summary><b>¿Se puede jugar Little Goody Two Shoes en español en PC?</b></summary>
+
+Sí, con este parche gratuito. La versión de Steam no trae español; el parche lo añade a tu copia del juego y funciona en Windows y en Steam Deck.
+</details>
 
 <details>
 <summary><b>¿Cómo actualizo el parche?</b></summary>

@@ -20,4 +20,4 @@ Traducción no oficial al español latinoamericano de **Little Goody Two Shoes**
 
 Si Windows muestra «Windows protegió su PC», elige **Más información → Ejecutar de todas formas** (el programa no está firmado). La suma SHA-256 de cada descarga está en el archivo `.sha256` que la acompaña.
 
-¿Algo en inglés o con errores? [Repórtalo aquí](https://github.com/IrodoriCiel/LGTS-Parche-Traduccion-Espanol/issues/new/choose) con una captura.
+¿Algo en inglés o con errores? [Repórtalo aquí](https://github.com/IrodoriCiel/Little-Goody-Two-Shoes-Traduccion-Espanol/issues/new/choose) con una captura.

@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.join(getattr(sys, "_MEIPASS", os.path.join(AQUI, ".."
 import config  # noqa: E402
 
 VERSION = "1.2.4"
-REPO = "https://github.com/IrodoriCiel/LGTS-Parche-Traduccion-Espanol"
+REPO = "https://github.com/IrodoriCiel/Little-Goody-Two-Shoes-Traduccion-Espanol"
 STEAM_APPID = 1812370
 UI = os.path.join(getattr(sys, "_MEIPASS", os.path.join(AQUI, "..")), "app", "ui")
 ICONO = os.path.join(getattr(sys, "_MEIPASS", os.path.join(AQUI, "..")), "app", "icono.ico")
